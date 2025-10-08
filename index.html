@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторна робота №7 — jQuery UI</title>
+
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+  <!-- jQuery UI -->
+  <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.3/themes/base/jquery-ui.css">
+  <script src="https://code.jquery.com/ui/1.13.3/jquery-ui.min.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="wrapper">
+    <header>
+      <h1>Лабораторна робота №7</h1>
+      <p><b>Тема:</b> JavaScript та бібліотека jQuery UI</p>
+
+      <ul id="menu">
+        <li>
+          <a href="#">Головна</a>
+        </li>
+        <li>
+          <a href="#">Теми ▼</a>
+          <ul class="submenu">
+            <li><a href="#">jQuery UI</a></li>
+            <li><a href="#">JavaScript</a></li>
+            <li><a href="#">HTML/CSS</a></li>
+          </ul>
+        </li>
+        <li><a href="#">Про студента</a></li>
+        <li><a href="#">Контакти</a></li>
+      </ul>
+    </header>
+
+    <main>
+      <section class="block">
+        <h3>Карусель зображень</h3>
+        <div class="carousel">
+          <img src="https://www.superprof.co.uk/blog/wp-content/uploads/2021/11/taking-better-pictures-scaled.jpg"
+            alt="Зображення 1" class="active">
+          <img
+            src="https://img.freepik.com/free-photo/multi-colored-creativity-close-up-human-eye-generated-by-ai_188544-15574.jpg?semt=ais_incoming&w=740&q=80"
+            alt="Зображення 2">
+          <img src="https://e0.pxfuel.com/wallpapers/242/419/desktop-wallpaper-beautiful-city-gallery-amazing-city.jpg"
+            alt="Зображення 3">
+        </div>
+
+        <div id="dialog-image" title="Зображення" style="display:none;">
+          <img src="" alt="Велике зображення" style="width:75vw; height:auto; border-radius:8px;">
+        </div>
+        <div class="carousel-buttons">
+          <button id="prev">Попереднє</button>
+          <button id="next">Наступне</button>
+        </div>
+      </section>
+
+      <section class="block">
+        <h3>Вибір дати</h3>
+        <input type="text" id="datepicker" placeholder="Оберіть дату">
+      </section>
+
+      <section class="block">
+        <h3>Слайдер</h3>
+        <div id="slider"></div>
+        <p>Поточне значення: <span id="slider-value">30</span>%</p>
+      </section>
+
+      <section class="block">
+        <h3>Вкладки</h3>
+        <div id="tabs">
+          <ul>
+            <li><a href="#tab-1">Про</a></li>
+            <li><a href="#tab-2">Факти</a></li>
+            <li><a href="#tab-3">Контакт</a></li>
+          </ul>
+          <div id="tab-1">
+            <p>jQuery UI — це набір віджетів, ефектів та тем для створення інтерактивних інтерфейсів.</p>
+          </div>
+          <div id="tab-2">
+            <ul>
+              <li>Простий у використанні</li>
+              <li>Має теми оформлення</li>
+              <li>Сумісний із усіма браузерами</li>
+            </ul>
+          </div>
+          <div id="tab-3">
+            <p>Студент групи ПЗ-2304 — <b>Дробот О.М.</b></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="block">
+        <h3>Автозаповнення</h3>
+        <p>Введіть назву мови програмування:</p>
+        <input id="autocomplete">
+      </section>
+
+      <section class="block">
+        <h3>Прогрес виконання</h3>
+        <div id="progressbar"></div>
+        <button id="start-progress">Почати</button>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2025, виконано для лабораторної роботи з JavaScript</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
